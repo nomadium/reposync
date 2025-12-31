@@ -1,11 +1,13 @@
 # public keys match fingerprints supplied by mirror operators, recorded in
-# 	$OpenBSD: mirrors.dat,v 1.662 2023/06/07 22:34:15 sthen Exp $
+# 	$OpenBSD: mirrors.dat,v 1.700 2025/12/11 17:44:20 tj Exp $
 anoncvs.au.openbsd.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPpTeopRqdpT0ayCNONtNu4Lic7Rt6MZ9qzSGeKubWwb
 anoncvs.comstyle.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFWyL989mMJukRIbkUuFc3MeQr7gc1jVEfq7rgHzB1M1
 obsdacvs.cs.toronto.edu ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILGXaVJmoeErILiy/AcpEdXjje8qT52c1uZQ57OAeV2S
 anoncvs.fr.openbsd.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAWAOWswB2i9A/JPqM4HW4R/a6wnxuz6V1KLX5/UFpTt
+mirror.osn.de ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHPEEojL+4vjd91Qpa038i4+JCEBYnMUnTZuqMxBC9x8
 ftp.hostserver.de ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGtEuMXXJNl4whGkEOPWiq/XHgfzejdJvOKFL8S3kZDL
 anoncvs.jp.openbsd.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFYRMi3hZtnica4YOsMOloTD8PSUWSyzCrUWQaMNwAg/
+anoncvs.eu.openbsd.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAlrzfidGaz5TVnzk8/0liYGC8EJSw6OsZL/HASHfuDZ
 anoncvs.spacehopper.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICKMw1124SdeCKgPNacn7lbHziZ4YhAeI9snPUl0u7Tn
 anoncvs1.usa.openbsd.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKIgvVhaeuGOvJ44zt63dvMWW+Fvuqn51U7rpNv+8N4+
 anoncvs4.usa.openbsd.org ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKMu9sGkTPHktNssA8p1FJyikKe7kVD3YuSlZZkOXkDv
